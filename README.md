@@ -8,9 +8,9 @@ Je suis Maëlle Nioche, développeuse web freelance et fondatrice de [**Kōji**]
 
 ### Services proposés :
 
-- **Développement front-end** (HTML, CSS, JavaScript, React)
+- **Développement full-stack**
 - **Intégration de maquettes**
-- **Création de sites vitrines** sur mesure
+- **Création de sites** sur mesure
 - Développement de **back-office**
 - **Responsive design** pour tous les supports
 - **Optimisation de performance et d’accessibilité**
@@ -45,14 +45,14 @@ React.js • JavaScript • SCSS / Sass • HTML5 • CSS3 • Vite
 <img src="https://skillicons.dev/icons?i=react,js,sass,html,css,vite" />
 
 ### Back-end & bases de données
-Node.js • Express • PHP • Symfony • MongoDB • MySQL
+PHP • Symfony • MySQL • Node.js • Express • MongoDB
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,php,symfony,mongodb,mysql" />
+<img src="https://skillicons.dev/icons?i=php,symfony,mysql,nodejs,express,mongodb" />
 
 ###  Outils & environnement de développement
-GitHub • GitHub Actions • Git • Docker • VS Code • NPM • Postman
+GitHub • GitHub Actions • Git • Docker • VS Code • Postman
 
-<img src="https://skillicons.dev/icons?i=github,githubactions,git,docker,vscode,npm,postman" />
+<img src="https://skillicons.dev/icons?i=github,githubactions,git,docker,vscode,postman" />
 
 ### Systèmes d’exploitation
 Windows • Linux Mint
